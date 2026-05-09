@@ -1,0 +1,11 @@
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\AiQaApplication.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\controller\UserPointsController.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\dto\LeaderboardEntry.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\dto\PointsRequest.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\dto\PointsResponse.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\entity\UserPoints.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\exception\InsufficientPointsException.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\exception\PointExceptionHandler.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\exception\UserNotFoundException.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\repository\UserPointsRepository.java
+D:\IDEA_Project\ai_learn\src\main\java\com\jichi\aiqa\service\UserPointsService.java

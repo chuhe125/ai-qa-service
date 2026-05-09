@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: ai-qa-service
+  data:
+    redis:
+      host: common-redis-dev.magestack.cn
+      port: 19389
+      username:
+      password: Sm9sVXBOYJjI030b5tz0trjpzvZzRhtZmEbv0uOImcD1wEDOPfeaqNU4PxHob/Wp
+      database: 9
+      timeout: 2s
+  ai:
+    dashscope:
+      api-key: sk-6e146f48caca4c2fb22e84fb7aac1eb4
+
+server:
+  port: ${SERVER_PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+      base-path: /actuator
+  endpoint:
+    health:
+      show-details: when_authorized
+      probes:
+        enabled: true
+  health:
+    redis:
+      enabled: true

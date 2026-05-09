@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile *)",
+      "Bash(dir pom.xml)",
+      "Bash(mvn --version)"
+    ]
+  }
+}
